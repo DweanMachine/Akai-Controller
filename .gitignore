@@ -1,0 +1,6 @@
+out/
+oracleJdk-26/
+*.class
+*.log
+.idea/workspace.xml
+.idea/shelf/
